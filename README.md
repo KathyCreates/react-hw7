@@ -19,4 +19,4 @@ src/components/* — компоненти, що читають дані з ко�
 src/App.tsx — сторінка з 2-3 рівнями вкладеності
 
 ## Demo
-Link: 
+Link: https://react-7hw.netlify.app/
